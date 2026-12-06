@@ -9,6 +9,9 @@ execution accuracy, so model and prompt changes are judged by numbers.
 
 > Status: v0.1, single-question API + minimal UI. See [Roadmap](#roadmap).
 
+Built with Claude Code as a learning project. The design decisions, evals and
+ES|QL work are mine.
+
 ## How it works
 
 ```
