@@ -1,0 +1,8 @@
+# Copy to .dev.vars (gitignored) for `wrangler dev` and `npm run eval`.
+ANTHROPIC_API_KEY=
+# Written by `npm run setup:es` (read-only key scoped to the allowed indices).
+ES_API_KEY=
+# Bearer token clients must send to /api/ask. Pick any long random string.
+API_TOKEN=change-me-local-dev-token
+# Optional: route Claude calls through Cloudflare AI Gateway.
+# ANTHROPIC_BASE_URL=https://gateway.ai.cloudflare.com/v1/<account_id>/<gateway_id>/anthropic

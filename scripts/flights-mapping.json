@@ -1,0 +1,24 @@
+{
+  "mappings": {
+    "dynamic": "strict",
+    "properties": {
+      "timestamp": { "type": "date" },
+      "flight_number": { "type": "keyword" },
+      "carrier": { "type": "keyword" },
+      "origin_airport": { "type": "keyword" },
+      "origin_city": { "type": "keyword" },
+      "origin_country": { "type": "keyword" },
+      "origin_weather": { "type": "keyword" },
+      "dest_airport": { "type": "keyword" },
+      "dest_city": { "type": "keyword" },
+      "dest_country": { "type": "keyword" },
+      "dest_weather": { "type": "keyword" },
+      "distance_km": { "type": "double" },
+      "flight_time_min": { "type": "double" },
+      "delay_min": { "type": "integer" },
+      "delay_type": { "type": "keyword" },
+      "cancelled": { "type": "boolean" },
+      "ticket_price": { "type": "double" }
+    }
+  }
+}

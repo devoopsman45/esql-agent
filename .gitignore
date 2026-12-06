@@ -1,0 +1,6 @@
+node_modules/
+.wrangler/
+.dev.vars
+data/*.ndjson
+evals/results/
+worker-configuration.d.ts

@@ -1,0 +1,26 @@
+{
+  "name": "esql-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Natural language to ES|QL agent on Cloudflare Workers, with an eval harness",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.node.json",
+    "gen:flights": "tsx scripts/generate-flights.ts",
+    "setup:es": "bash scripts/setup-es.sh",
+    "eval": "tsx --env-file=.dev.vars evals/run.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.169.1"
+  }
+}

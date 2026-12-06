@@ -1,0 +1,21 @@
+name = "esql-agent"
+main = "src/worker.ts"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Default model. Change it here; no code changes needed.
+LLM_MODEL = "claude-haiku-5-5"
+# Models a request may pick with "model": "...". Anything else is rejected.
+ALLOWED_MODELS = "claude-haiku-5-5,claude-sonnet-5-5,claude-opus-5-5"
+# Elasticsearch endpoint. Local dev: the WSL node. Production: Tunnel / Elastic Cloud URL.
+ES_URL = "http://localhost:9200"
+# Indices the agent may query (exact names, comma-separated).
+ALLOWED_INDICES = "flights"
+# Hard cap on rows returned by any generated query.
+MAX_ROWS = "500"
+
+# Secrets (never commit these):
+#   local dev  -> .dev.vars  (see .dev.vars.example)
+#   production -> wrangler secret put ANTHROPIC_API_KEY / ES_API_KEY / API_TOKEN
+# Optional: ANTHROPIC_BASE_URL to route through Cloudflare AI Gateway.
